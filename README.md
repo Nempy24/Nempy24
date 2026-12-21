@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @Gift Ojonemile Onuche
 - 👀 I’m interested in everything coding
-- 🌱 I’m currently learning Machine Learning and Artifical Intelligence
 - 💞️ I’m looking to collaborate on Data Analytics, Data Science, Bioinformatics and Machine Learning
 - 📫 How to reach me oogift2019@gmail.com
 - 😄 Pronouns: She/Her
